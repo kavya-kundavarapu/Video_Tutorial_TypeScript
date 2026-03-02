@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 id="msg">user enterd is:</h1>
+    <!-- null data type ${a} -->
+  </body>
+  <script>
+    var a = prompt("enter name");
+    console.log(`the name is ${a}`);
+    var id = document.getElementById("msg");
+    if (a === null) {
+      id.innerHTML = "user cancelled the task..";
+    } else {
+      id.innerHTML = `user clicks the ok and entered name is::: ${a}`;
+    }
+  </script>
+</html>

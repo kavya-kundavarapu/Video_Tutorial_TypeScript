@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      function insertClick() {
+        //document.write("inserted");
+        alert("inserted");
+      }
+      function bodyLoad() {
+        document.getElementById("btnAdd").addEventListener("click", () => {
+          document.write("record added");
+        });
+        //step1.create element and store it in a variable
+        let btn = document.createElement("button");
+        //2.write or give a name to the button inside a button like add,delete,submit button
+        btn.innerText = "delete";
+        // alert("record added"); //it is showing alert at starting,i need an alert when i click that specific button
+        //3.add this button into the body
+        // btn.querySelector("body").appendChild(btn);
+        document.body.appendChild(btn);
+        //how i give alert() to delete button
+      }
+    </script>
+  </head>
+  <body onload="bodyLoad()">
+    <div>
+      <button onclick="insertClick()">Insert</button>
+      <button id="btnAdd">Add</button>
+      <!-- create a button using javascript/// -->
+    </div>
+  </body>
+</html>

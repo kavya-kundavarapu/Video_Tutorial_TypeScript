@@ -1,0 +1,32 @@
+[
+  {
+    "title": "dharundhar",
+    "image": "images/m1.png",
+    "language": "hindi",
+    "certificate": "UA"
+  },
+  {
+    "title": "ikkis",
+    "image": "images/m2.png",
+    "language": "hindi",
+    "certificate": "UA"
+  },
+  {
+    "title": "sponger movie",
+    "image": "images/m3.png",
+    "language": "english",
+    "certificate": "13+"
+  },
+  {
+    "title": "house maid",
+    "image": "images/m4.png",
+    "language": "english",
+    "certificate": "UA"
+  },
+  {
+    "title": "avatar",
+    "image": "images/m5.png",
+    "language": "hindi",
+    "certificate": "UA"
+  }
+]
